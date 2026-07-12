@@ -1,0 +1,14 @@
+BANANA RUSH · VERSIÓN 36
+
+- Nueva pantalla de inicio adaptable a móvil y escritorio.
+- Personaje integrado desde la hoja de sprites aportada: reposo, carrera, salto y daño.
+- Nuevos enemigos rojos animados.
+- Nuevos iconos de velocidad, doble salto, escudo y vida.
+- Iconos ilustrados propios para los diez niveles en el selector.
+- Todos los recursos incluidos en la caché sin conexión de la PWA.
+
+SUBIDA A GITHUB PAGES
+
+Sube el contenido de esta carpeta o del ZIP directamente a la raíz del repositorio.
+No subas la carpeta contenedora como un nivel adicional. index.html debe quedar en la raíz.
+Después de publicar, recarga una vez con Ctrl+F5 para sustituir la caché anterior.
